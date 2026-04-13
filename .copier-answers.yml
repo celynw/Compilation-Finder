@@ -1,0 +1,8 @@
+# Changes here will be overwritten by Copier; do not edit
+_commit: v1.2.5
+_src_path: python-project-template/
+author_email: 3299161+celynw@users.noreply.github.com
+author_name: Celyn Walters
+project_name: Compilation Finder
+project_slug: compilation_finder
+python_version: '3.14'
