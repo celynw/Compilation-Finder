@@ -29,7 +29,7 @@ def test_main_renders_matches_as_table(monkeypatch: MonkeyPatch) -> None:
 	assert "Track One" in result.stdout
 	assert "Artist Two" in result.stdout
 	assert "recording-1" in result.stdout
-	assert "0.988" in result.stdout
+	assert "98.8%" in result.stdout
 
 
 def test_main_prints_message_when_no_matches(monkeypatch: MonkeyPatch) -> None:
